@@ -1,0 +1,204 @@
+/* ====== POSTOJEĆI STIL ====== */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #eef4fb;
+  margin: 0;
+}
+
+.navbar {
+  background-color: #1e88e5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.nav-left {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.nav-links li a:hover {
+  color: #bbdefb;
+  text-decoration: underline;
+}
+
+/* ====== DODATO – MODERNI DETALJI ====== */
+
+/* Efekat pri prelasku mišem preko cele trake */
+.navbar:hover {
+  background-color: #1565c0;
+  transition: 0.3s;
+}
+
+/* Aktivni link */
+.nav-links li a.active {
+  border-bottom: 2px solid #bbdefb;
+  padding-bottom: 2px;
+}
+
+/* Glavni kontejner (stranica) */
+.main-container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+/* Dugmad */
+button {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background-color: #0d47a1;
+  transform: scale(1.03);
+}
+
+/* Tabele */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th,
+td {
+  border: 1px solid #bbdefb;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: #e3f2fd;
+  color: #0d47a1;
+  font-weight: 600;
+}
+
+/* Formulari (inputi, selecti, textarea) */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #90caf9;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #1565c0;
+}
+
+/* Centrirano dugme za čuvanje termina */
+.save-section {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.save-btn {
+  background-color: #1976d2;
+  color: white;
+  font-size: 16px;
+  padding: 10px 35px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.save-btn:hover {
+  background-color: #0d47a1;
+  transform: scale(1.05);
+}
+
+/* Glavni naslov stranice */
+.page-title {
+  text-align: center;
+  color: #1565c0;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+.logout-btn {
+  background: transparent;
+  border: 1px solid #fff;
+  color: white;
+  border-radius: 5px;
+  padding: 5px 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.logout-btn:hover {
+  background: #bbdefb;
+  color: #0d47a1;
+}
+/* ===== Dropdown stil ===== */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-toggle {
+  cursor: pointer;
+  color: white;
+  font-weight: 500;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 6px;
+  padding: 8px 0;
+  list-style: none;
+  margin: 0;
+  display: none;
+  min-width: 160px;
+  z-index: 100;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu li a {
+  color: #1565c0;
+  text-decoration: none;
+  display: block;
+  padding: 8px 14px;
+  transition: background-color 0.2s;
+}
+
+.dropdown-menu li a:hover {
+  background-color: #e3f2fd;
+}

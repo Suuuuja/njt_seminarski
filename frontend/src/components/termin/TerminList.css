@@ -1,0 +1,69 @@
+.termin-list-container {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.search-bar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.termin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.termin-table th, .termin-table td {
+  border: 1px solid #bbdefb;
+  text-align: center;
+  padding: 8px;
+}
+
+.selected-row {
+  background-color: #bbdefb;
+}
+
+.btn-detalji {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+/* 🔹 Modal stilovi */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 60%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Dugme detalji */
+.termin-buttons {
+  margin-top: 10px;
+  text-align: center;
+}

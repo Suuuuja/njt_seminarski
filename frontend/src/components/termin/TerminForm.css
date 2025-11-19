@@ -1,0 +1,126 @@
+.termin-container {
+  width: 80%;
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: visible;
+}
+
+h2 {
+  text-align: center;
+  color: #1565c0;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-weight: 600;
+  display: block;
+  color: #0d47a1;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #90caf9;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #1565c0;
+}
+
+/* 🔹 Dugmad za stavke i čuvanje */
+.buttons,
+.stavka-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 10px 0;
+}
+
+.buttons button,
+.stavka-buttons button,
+.save-btn {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.buttons button:hover,
+.stavka-buttons button:hover,
+.save-btn:hover {
+  background-color: #0d47a1;
+  transform: scale(1.03);
+}
+
+/* 🔹 Tabela stavki */
+.stavke-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  overflow: visible;
+}
+
+.stavke-table th,
+.stavke-table td {
+  border: 1px solid #bbdefb;
+  padding: 6px;
+  text-align: center;
+}
+
+.stavke-table th {
+  background-color: #e3f2fd;
+  color: #0d47a1;
+}
+
+/* 🔹 Sekcija za čuvanje termina */
+.save-section {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.save-btn {
+  background-color: #1976d2;
+  color: white;
+  font-size: 16px;
+  padding: 10px 30px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+/* Efekat selektovanog reda u tabeli */
+.selected-row {
+  background-color: #bbdefb !important;
+  transition: background-color 0.2s ease;
+}
+
+.stavke-table tr:hover {
+  background-color: #e3f2fd;
+  cursor: pointer;
+}
+
+.selected-row td {
+  border-bottom: 2px solid #1565c0;
+  font-weight: 600;
+  color: #0d47a1;
+}
+
